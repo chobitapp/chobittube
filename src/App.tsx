@@ -109,7 +109,7 @@ export default function App() {
 					<VStack gap={4}>
 						<Heading level={1} className="brand-logo">
 							<img
-								src="/favicon.png"
+								src="/bit.png"
 								alt=""
 								width={28}
 								height={28}

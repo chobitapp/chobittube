@@ -35,14 +35,14 @@
 	"devDependencies": {
 		"@astryxdesign/cli": "^0.6.0",
 		"@biomejs/biome": "^2.6.11",
-		"@cloudflare/vite-plugin": "^1.70.2",
-		"@cloudflare/workers-types": "^5.20261210.1",
-		"@types/react": "^19.3.3",
+		"@cloudflare/vite-plugin": "^1.72.3",
+		"@cloudflare/workers-types": "^5.20261217.1",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6.3.1",
-		"typescript": "^7.0.2",
-		"vite": "^8.4.2",
+		"typescript": "^7.1.2",
+		"vite": "^8.4.4",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1"
+		"wrangler": "^4.176.0"
 	}
 }
